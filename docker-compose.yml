@@ -1,0 +1,16 @@
+services:
+  docbot:
+    build: .
+    ports:
+      - "8000:8000"
+    env_file:
+      - backend/.env
+    environment:
+      DATABASE_PATH: /app/data/docbot.db
+      CORS_ORIGINS: http://localhost:8000
+    volumes:
+      - docbot-data:/app/data   # la base SQLite persiste entre les redémarrages
+    restart: unless-stopped
+
+volumes:
+  docbot-data:

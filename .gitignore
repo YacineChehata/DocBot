@@ -1,0 +1,25 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+
+# Données locales (base SQLite)
+backend/data/
+*.db
+
+# Front-end
+node_modules/
+frontend/dist/
+backend/static/
+
+# Éditeurs / OS
+.vscode/
+.idea/
+.DS_Store
